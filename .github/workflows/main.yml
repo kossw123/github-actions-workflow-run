@@ -1,7 +1,6 @@
 name: Main workflows
 on:
-    push:
-        branches: [main]
+    workflow_dispatch:
 jobs:
     run-it:
         runs-on: ubuntu-latest

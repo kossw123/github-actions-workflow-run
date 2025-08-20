@@ -1,0 +1,13 @@
+name: Workflow Run Example
+on:
+  workflow_run:
+    workflows: ["Main workflows"]   # 다른 워크플로 이름
+    types:
+      - completed
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print on Workflow Run
+        run: echo "Hello from workflow_run event!"
