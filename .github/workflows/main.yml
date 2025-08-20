@@ -1,0 +1,11 @@
+name: Main workflows
+on:
+    push:
+        branches: [main]
+jobs:
+    run-it:
+        runs-on: ubuntu-latest
+        
+        steps:
+            - name: Print on Push
+              run: echo "push event trigger!!"
